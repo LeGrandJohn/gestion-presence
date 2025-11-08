@@ -1,0 +1,26 @@
+# ============================
+# GITIGNORE - GESTION PRESENCES
+# ============================
+
+# Ignorer la base de données SQLite
+data/*.db
+data/*.sqlite
+
+# Ignorer les fichiers JSON de test
+data/*.json
+
+# Ignorer les images temporaires
+assets/images/*.txt
+assets/images/profile-placeholder.png
+
+# Fichiers et dossiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers spécifiques à VS Code
+.vscode/
+*.code-workspace
+
+# Sauvegardes temporaires
+*.log
+*.bak
